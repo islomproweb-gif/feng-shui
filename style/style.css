@@ -1,0 +1,447 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1730px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.nav {
+  max-width: 1920px;
+  width: 100%;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #242424;
+}
+
+.nav_box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav_menu {
+  display: flex;
+  gap: 120px;
+}
+
+.nav_logo {
+  display: flex;
+  gap: 60px;
+}
+
+.nav_menu-link {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #242424;
+  text-decoration: none;
+}
+
+.nav_title {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #242424;
+}
+
+.intro_box {
+  background: url(../images/introimg.png) no-repeat center center/ cover;
+  max-width: 1920px;
+  width: 100%;
+  height: 1000px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.intro_title {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 74px;
+  line-height: 100%;
+  color: #eeeeee;
+  max-width: 1159px;
+  width: 100%;
+}
+
+.intro_text {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #eeeeee;
+  max-width: 984px;
+  width: 100%;
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+.intro_btn {
+  width: 264px;
+  height: 80px;
+  background-color: unset;
+  border: 2px solid #eeeeee;
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #eeeeee;
+  cursor: pointer;
+}
+
+.shop_title-box {
+  display: flex;
+  gap: 20px;
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 100%;
+}
+
+.shop_border {
+  border: 2px solid #242424;
+  width: 144px;
+  height: 2px;
+  margin-top: 20px;
+  margin-bottom: 21px;
+}
+
+.shop_box {
+  margin-top: 140px;
+}
+
+.shop_text-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.shop_text {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #242424;
+}
+
+.shop_text1 {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  color: #6c6c6c;
+}
+
+.shop_card {
+  background-image: url(../images/shopimg1.png);
+  max-width: 840px;
+  width: 100%;
+  height: 400px;
+}
+
+.shop_card1 {
+  background-image: url(../images/shopimg2.png);
+  max-width: 840px;
+  width: 100%;
+  height: 400px;
+}
+
+.sale {
+  width: 120px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #242424;
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #F9F8F4;
+  position: absolute;
+  top: 24px;
+  left: 24px;
+}
+
+.section_left {
+  background: url(../images/shopimg1.png) no-repeat center center/ cover;
+  max-width: 840px;
+  height: 400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.section_left_ {
+  background: url(../images/shopimg2.png) no-repeat center center/ cover;
+  max-width: 840px;
+  height: 400px;
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+
+
+}
+
+.section_right {
+  background: url(../images/shopimg3.png) no-repeat center center/ cover;
+  max-width: 840px;
+  width: 100%;
+  height: 824px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.section_all {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: 60px;
+}
+
+.section_card {
+  display: flex;
+  max-width: 1840px;
+  width: 100%;
+  gap: 20px;
+  flex-direction: column;
+}
+
+.sakura {
+  padding: 0 0 24px 24px;
+}
+
+.fuji {
+  padding: 0 0 24px 24px;
+}
+
+.sakura_title {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #F9F8F4;
+}
+
+.sakura_text {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  color: #F9F8F4;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.sakura_text1 {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  color: #F9F8F4;
+  margin-bottom: 40px;
+}
+
+.price {
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #F9F8F4;
+}
+
+.card_1 {
+  background: url(../images/1.png) no-repeat center center/cover;
+  max-width: 552px;
+  width: 100%;
+  height: 800px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+
+
+}
+
+.logo {
+  display: flex;
+  gap: 24px;
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  cursor: pointer;
+}
+
+.btn {
+  width: 200px;
+  height: 80px;
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #242424;
+  background-color: #F9F8F4;
+  margin-left: 24px;
+  margin-bottom: 24px;
+  cursor: pointer;
+  border: none;
+}
+
+.bestsellers {
+  margin-top: 60px;
+  display: flex;
+  gap: 24px;
+
+}
+
+.card_boxx {
+  padding: 0 0 20px 24px;
+}
+
+.card_2 {
+  background: url(../images/2.png) no-repeat center center/cover;
+  max-width: 552px;
+  width: 100%;
+  height: 800px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+
+
+}
+
+.card_3 {
+  background: url(../images/3.png) no-repeat center center/cover;
+  max-width: 552px;
+  width: 100%;
+  height: 800px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.bestsellers2 {
+  margin-top: 24px;
+  display: flex;
+  gap: 24px;
+}
+
+.card_4 {
+  background: url(../images/4.png) no-repeat center center/cover;
+  max-width: 552px;
+  width: 100%;
+  height: 800px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.card_5 {
+  background: url(../images/5.png) no-repeat center center/cover;
+  max-width: 552px;
+  width: 100%;
+  height: 800px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.card_6 {
+  background: url(../images/6.png) no-repeat center center/cover;
+  max-width: 552px;
+  width: 100%;
+  height: 800px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+.footer_img {
+  max-width: 1700px;
+  width: 100%;
+  height: 600px;
+  margin-top: 60px;
+  margin-bottom: 140px;
+}
+
+.footer {
+  max-width: 1920px;
+  width: 100%;
+  height: 344px;
+  border-top: 2px solid #242424;
+  display: flex;
+  align-items: center;
+}
+
+.footer_nav {
+  display: flex;
+  align-items: center;
+}
+
+.footer_box {
+  display: flex;
+  gap: 236px;
+  padding: 0 585px 0 0;
+}
+
+.footer_menu {
+  display: flex;
+  text-decoration: none;
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  color: #242424;
+}
+
+.footer_follow {
+  width: 164px;
+  height: 70px;
+
+}
+
+.follow_title {
+  display: flex;
+  font-family: Share Tech Mono;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 90%;
+}
+.footer_logo{
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
